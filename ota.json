@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "build_time": "2026-07-06 12:00:00 UTC",
+  "firmware_url": "https://YOUR_USERNAME.github.io/REPO_NAME/firmware/firmware.bin",
+  "checksum_url": "https://YOUR_USERNAME.github.io/REPO_NAME/firmware/firmware.bin.sha256",
+  "min_esp_idf_version": "v5.5.4",
+  "target_chip": "esp32"
+}
+
